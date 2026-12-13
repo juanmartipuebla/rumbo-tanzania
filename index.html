@@ -141,8 +141,7 @@ setTimeout(()=>map.invalidateSize(),300);
           statusFor(day, "Fotografía eliminada.");
         } catch (error) {
           remove.disabled = false;
-          statusFor(day, "No se pudo eliminar la foto. Inténtalo de nuevo.");
-        }
+statusFor(day, "Error al eliminar: " + (error.message || String(error)));        }
       });
       card.append(link, remove);
       container.appendChild(card);
